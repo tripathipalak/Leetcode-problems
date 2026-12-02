@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/tripathipalak/Leetcode-problems/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/tripathipalak/Leetcode-problems/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/tripathipalak/Leetcode-problems/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/tripathipalak/Leetcode-problems/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/tripathipalak/Leetcode-problems/tree/master/0628-maximum-product-of-three-numbers) |
 | [3536-maximum-product-of-two-digits](https://github.com/tripathipalak/Leetcode-problems/tree/master/3536-maximum-product-of-two-digits) |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/tripathipalak/Leetcode-problems/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/tripathipalak/Leetcode-problems/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/tripathipalak/Leetcode-problems/tree/master/0202-happy-number) |
+| [0242-valid-anagram](https://github.com/tripathipalak/Leetcode-problems/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/tripathipalak/Leetcode-problems/tree/master/0268-missing-number) |
 ## Math
 |  |
@@ -57,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/tripathipalak/Leetcode-problems/tree/master/0013-roman-to-integer) |
 | [0038-count-and-say](https://github.com/tripathipalak/Leetcode-problems/tree/master/0038-count-and-say) |
+| [0242-valid-anagram](https://github.com/tripathipalak/Leetcode-problems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/tripathipalak/Leetcode-problems/tree/master/0344-reverse-string) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/tripathipalak/Leetcode-problems/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 ## Prefix Sum
